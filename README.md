@@ -93,9 +93,6 @@ lab_03/
     test_catalog.py
     test_models.py
     test_storage.py
-  task/
-    grading.md
-    task.md
   .gitignore
   pyproject.toml
   README.md
